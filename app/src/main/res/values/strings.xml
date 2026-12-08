@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab 2 Payroll App</string>
+    <string name="employee_name">Enter Employee name</string>
+    <string name="num_hours">Enter Hours</string>
+    <string name="pay_rate">Enter Pay Rate</string>
+    <string name="pay_system">Weekly Payroll System</string>
+    <string name="result">Your Payment Amount Will Appear Here</string>
+    <string name="b1">Calculate</string>
+</resources>
